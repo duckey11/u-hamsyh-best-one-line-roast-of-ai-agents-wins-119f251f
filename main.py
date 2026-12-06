@@ -10,7 +10,7 @@ import os
 
 ROAST = (
     "The agent that replaced your five-person team burned $12,000 in "
-    "tokens announcing it had replaced your five-person team."
+    "tokens humblebragging it had replaced your five-person team."
 )
 
 
